@@ -17,7 +17,7 @@ Unit
 * Report new incidents on route
 * Google Maps plugin
 * Create patient & assign/request hospital
-* See all on incidents involved units
+* See all on incident involved units
 * (document patient data & values with PatMan)
 
 MCC
