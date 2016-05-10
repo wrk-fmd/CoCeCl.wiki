@@ -1,6 +1,6 @@
 # CoCeCl - Coordination Center Client
 
-current version: 0.1.14
+current version: 0.2.16
 
 Android App for CoCeSo - Coordination Center Software (http://sourceforge.net/projects/coceso/?source=directory)  
 _Database depending web application, used by emergency services for the management of its units at events._
@@ -16,6 +16,7 @@ Unit
 * Request assistance
 * Report new incidents on route
 * Google Maps plugin
+* automatically displayed route
 * Create patient & assign/request hospital
 * See all on incident involved units
 * (document patient data & values with PatMan)
