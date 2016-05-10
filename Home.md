@@ -9,17 +9,17 @@ _Database depending web application, used by emergency services for the manageme
 
 
 Unit
-* LogIn/Register - authorization system
+* [[LogIn/Register|LogIn/Register]] - authorization system
 * Receive incident/task & details
 * Set Unit Status
 * Direct call to Mobile Command Center
 * Request assistance
 * Report new incidents on route
-* Google Maps plugin
+* [[Google Maps plugin|Map screen]]  
 * automatically displayed route
 * Create patient & assign/request hospital
 * See all on incident involved units
-* (document patient data & values with PatMan)
+* (document patient data & values with [[PatMan|PATMAN - Patient Manager]])
 
 MCC
 * See all units with current position on map
