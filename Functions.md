@@ -1,10 +1,35 @@
 # CoCeCl functions
 
 ## LogIn/Register
+Register on Server   
+LogIn if registered an approved by MCC
 
 ## Settings
+### General
+
+* Fullscreen
+* GPS
+* Radio stream
+* Alarm sounds
+* Light/Dark layout
+
+### Navigation
+
+* Maps fragment on/off
+* Automatic routing
+* fastest or shortes route
+* avoid motorway
+
+### Optional
+
+* language (english, german)
+* direct call IT
 
 ## InfoPage
+General Information about event and unit  
+Webview: load HTML file from server  
+Access Settings  
+End Application and unregister from server
 
 ## MainStatus
 
@@ -70,7 +95,9 @@ Open PatMan documentation system - tablet only
 Number - PLS  
 Name  
 Date of birth  
+Insurance number  
 Gender  
+Hospital ward  
 
 ## Relocation
 
@@ -79,4 +106,5 @@ Additional information
 
 ## Map
 
-Show route to next destination
+Show route to next destination  
+Enable or Disable GoogleMaps traffic view
