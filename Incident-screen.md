@@ -1,0 +1,24 @@
+## Incident/Task
+
+### Type
+Emergency  
+Task  
+Relocation  
+Transfer
+
+### Status
+Incident/Task status  
+QU - ZBO - BO - ZAO - AAO - completion 
+
+### Incident/Task Details
+Ground for appeal  - keyword
+Location of calling - address  
+Additional information  
+Caller information
+
+### Patient management
+Create patient  
+No intervention  
+
+### Assigned units
+Show all on incident/task assigned units
