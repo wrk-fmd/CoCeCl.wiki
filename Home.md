@@ -28,8 +28,8 @@ MCC
 
 ## App Activities
 
-1. LogIn/Register  
-2. InfoScreen  
+1. [[LogIn/Register|LogIn/Register]]  
+2. [[InfoScreen|InfoScreen]]  
 3. Main  
 3.1. [[Event & unit overview|Main screen]]  
 3.2. [[Incident|Incident screen]]   
