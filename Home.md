@@ -26,6 +26,14 @@ MCC
 * Reduce radio usage
 * Easy incident/task handling
 
-## PatMan - Patient Manager
+## App Activities
 
-Built in documentation system (work in progress)
+1. LogIn/Register  
+2. InfoScreen  
+3. Main  
+3.1. Event & unit overview 
+3.2. Incident 
+3.3. Delivery location / Hospital  
+3.4. Map  
+3.5. Navigation Drawer  
+4. Settings
