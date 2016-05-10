@@ -37,3 +37,4 @@ MCC
 3.4. [[Map|Map screen]]  
 3.5. [[Navigation Drawer|Navigation Drawer]]  
 4. [[Settings|Settings]]
+5. [[Requirements|Requirements]]
