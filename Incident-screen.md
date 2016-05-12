@@ -22,3 +22,9 @@ No intervention
 
 ### Assigned units
 Show all on incident/task assigned units
+
+Screenshots ver 0.2.18
+
+TOP | BOTTOM
+------------ | -------------
+<img src="https://github.com/wrk-fmd/CoCeCl/blob/master/screenshots/status_top.png" width="200"> | <img src="https://github.com/wrk-fmd/CoCeCl/blob/master/screenshots/status_bottom.png" width="200">
