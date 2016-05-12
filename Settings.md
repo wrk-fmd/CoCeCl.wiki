@@ -18,3 +18,7 @@
 
 * language (english, german)
 * direct call IT
+
+Screenshot 0.2.18
+
+<img src="https://github.com/wrk-fmd/CoCeCl/blob/master/screenshots/settings.png" width="200">
