@@ -19,3 +19,10 @@ Date of birth
 Insurance number  
 Gender  
 Hospital ward
+
+Screenshot 0.2.18
+
+TOP | BOTTOM
+------------ | -------------
+<img src="https://github.com/wrk-fmd/CoCeCl/blob/master/screenshots/delivery_top.png" width="200"> | <img src="https://github.com/wrk-fmd/CoCeCl/blob/master/screenshots/delivery_bottom.png" width="200">
+
