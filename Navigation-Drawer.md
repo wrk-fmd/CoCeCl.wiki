@@ -9,3 +9,7 @@
 * ICD-10 2015 - opens icd10 website in browser
 * PTCA duty plan vienna - displays hospital, station & phone number
 * Messages - shows dialog with received SMS (from specific predefined number) & from MCC server
+
+Screenshot 0.2.18
+
+<img src="https://github.com/wrk-fmd/CoCeCl/blob/master/screenshots/navdrawer.png" width="200">
